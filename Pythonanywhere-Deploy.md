@@ -24,6 +24,17 @@
   ```
 * setup WSGI
   ```Python
+  # imports
+  ...
+  import os
+  import time
+
+  os.environ["TZ"] = "Europe/Moscow"
+  time.tzset()
+  
+  # sys stuff
+  ...
+
   from spbu4u_flask.py import app as application
   ```
 * navigate to `<host>/tg/reset_webhook`
