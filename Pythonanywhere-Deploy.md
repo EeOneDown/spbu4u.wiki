@@ -1,7 +1,7 @@
 # pythonanywhere deploy (Flask)
 * create venv
   ```bash
-  mkvirtualenv --python=/usr/bin/python3.6 <env-name>
+  mkvirtualenv --python=/usr/bin/python3.9 <env-name>
   workon <env-name>
   pip install -r requirements.txt
   ```
